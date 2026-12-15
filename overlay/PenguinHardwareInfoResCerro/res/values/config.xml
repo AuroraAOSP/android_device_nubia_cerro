@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PenguinOS: hardware-info-specs — cerro (NX721J / Z60 Ultra) -->
+<resources>
+    <string name="config_device_soc_name" translatable="false">Snapdragon 8 Gen 3</string>
+    <string name="config_device_display_size" translatable="false">6.8\"</string>
+    <string name="config_device_camera_spec" translatable="false">50MP + 64MP + 50MP</string>
+</resources>

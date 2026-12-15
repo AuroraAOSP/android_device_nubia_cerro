@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "PenguinHardwareInfoResCerro",
+    theme: "PenguinHardwareInfoResCerro",
+    device_specific: true,
+}
